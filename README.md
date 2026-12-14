@@ -1,6 +1,6 @@
 # Data Jobs Dashboard / Power BI
 
-![Dashboard Page 1](./Images/proj%201.png)
+![Dashboard Page 1](./Images/Dashbored_1.png)
 ## Introduction
 
 This dashboard was created for **Job Seekers, Job Transitioners, and Job Swappers**  to solve a common problem: information about the data job market is scattered and hard to grasp. *Using a real-world dataset of 2024 data science job postings* (including titles, salaries, and locations), this project provides a single, easy-to-use interface to explore market trends and compensation.
@@ -26,13 +26,13 @@ The report is structured into two interactive pages, providing both a high-level
 
 ### Page 1: Job Market Overview
 
-![Dashboard Page 1](./Images/proj%201.png)
+![Dashboard Page 1](./Images/Dashbored_1.png)
 
 The main dashboard provides a comprehensive snapshot of the job market through key performance indicators (KPIs), including total job postings, median yearly salaries, and the most in-demand job titles. It allows users to quickly identify market trends and understand the overall distribution of job opportunities.
 
 ### Page 2: Job Title Detailed Analysis
 
-![Dashboard Page 1](./Images/prj%201-1.png)
+![Dashboard Page 1](./Images/Dashboard_2.png)
 
 This page provides a deeper analysis of a selected job title through the Drill-Through feature. Users can explore specific insights, including salary ranges, work-from-home opportunities, leading hiring platforms, and the geographical distribution of job postings worldwide.
 
